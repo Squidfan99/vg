@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.joel4848.visibleghosts.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "MixinInvisibilityAlpha",
+    "MixinInvisibilityEntity"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
